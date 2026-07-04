@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>校园网登录</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="login">
+  <main class="login-page">
+    <header class="site-header">
+      <div class="brand">
+        <span class="wifi-mark" aria-hidden="true"></span>
+        <div>
+          <p class="brand-cn">清华大学</p>
+          <h1>无线校园网</h1>
+          <p class="brand-en">Tsinghua University Wireless Network</p>
+        </div>
+      </div>
+
+      <div class="campus-service" aria-label="校园信息服务">
+        <span class="service-symbol" aria-hidden="true">THU</span>
+        <div>
+          <strong>At Tsinghua</strong>
+          <span>清华大学移动应用平台</span>
+        </div>
+      </div>
+    </header>
+
+    <p class="follow-tip">欢迎关注“清华大学信息服务”</p>
+
+    <section class="login-scene" aria-label="校园网登录区域">
+      <div class="intro-panel">
+        <div class="greeting" aria-hidden="true">
+          <span class="smile">;）</span>
+          <span class="hello-cn">你好，</span>
+          <span class="hello-en">Hi,</span>
+        </div>
+
+        <section class="notice-panel">
+          <h2><span aria-hidden="true">♟</span> 通知 <small>Notification</small></h2>
+          <p>
+            欢迎使用校园无线网络。请使用本人账号登录，并遵守校园网络管理规定。
+            如遇连接问题，可通过页面下方的帮助与联系入口获取支持。
+          </p>
+        </section>
+      </div>
+
+      <form class="login-card" id="loginForm" novalidate>
+        <div class="form-row">
+          <label for="username">
+            <span>用户名</span>
+            <small>User ID</small>
+          </label>
+          <input
+            id="username"
+            name="username"
+            type="text"
+            autocomplete="username"
+            aria-describedby="loginHint"
+          >
+        </div>
+
+        <div class="form-row">
+          <label for="password">
+            <span>密码</span>
+            <small>Password</small>
+          </label>
+          <input
+            id="password"
+            name="password"
+            type="password"
+            autocomplete="current-password"
+          >
+        </div>
+
+        <p class="login-hint" id="loginHint">请输入任意非空用户名和密码进行模拟连接。</p>
+
+        <button class="connect-button" type="submit">
+          <strong>连接</strong>
+          <span>Connect</span>
+        </button>
+      </form>
+    </section>
+
+    <section class="download-section" aria-label="客户端和附加功能">
+      <h2><span aria-hidden="true">↓</span> 下载客户端 <small>Client Download</small></h2>
+      <div class="platform-list">
+        <span>Windows</span>
+        <span>macOS</span>
+        <span>Linux</span>
+        <span>Android</span>
+        <span>iOS</span>
+      </div>
+      <nav class="login-links" aria-label="附加功能">
+        <span class="utility-item">收藏<br><small>Bookmark</small></span>
+        <span class="utility-item">帮助<br><small>Help</small></span>
+        <span class="utility-item">联系<br><small>Contact</small></span>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,18 @@
+# 本地工具目录
+.agents/
+
+# 报告生成、渲染和审计产物
+work/tmp/
+work/original_render/
+work/report_render/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# Office 临时文件
+~$*.docx
+
+# 操作系统生成文件
+.DS_Store
+Thumbs.db

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>校园网连接状态</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-page="connected">
+  <main class="status-page">
+    <section class="status-scene" aria-label="校园网连接成功页面">
+      <div class="welcome-card" aria-hidden="true">
+        <p class="face">:P</p>
+        <p class="welcome-cn">欢迎，</p>
+        <p class="welcome-en">Welcome,</p>
+      </div>
+
+      <article class="status-card">
+        <!-- 用户名由 script.js 从登录状态中读取并填入。 -->
+        <h1 class="username" id="currentUsername">正在读取用户信息</h1>
+
+        <div class="data-row">
+          <div class="label">已连接<span>Duration</span></div>
+          <div class="duration" id="durationDisplay" aria-label="已连接时间">00:00:00</div>
+        </div>
+
+        <div class="data-row">
+          <div class="label">已用流量<span>Usage</span></div>
+          <div class="usage-wrap">
+            <div class="scale" aria-hidden="true">
+              <span>20</span><span>30</span><span>40</span><span>50</span>
+            </div>
+            <div class="meter" id="trafficMeter" role="img" aria-label="已使用流量 0 GB">
+              <div class="used" id="trafficBar"></div>
+              <div class="remaining"></div>
+              <span class="traffic-value" id="trafficDisplay">0G</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="disconnect-sheet">
+          <button class="disconnect-button" type="button" id="disconnectButton">
+            <strong>断开连接</strong>
+            <span>Disconnect</span>
+          </button>
+        </div>
+      </article>
+
+      <nav class="quick-links" aria-label="相关网站">
+        <a href="https://info.tsinghua.edu.cn/" target="_blank" rel="noreferrer">
+          <i class="icon">i</i>Info
+        </a>
+        <a href="https://lib.tsinghua.edu.cn/" target="_blank" rel="noreferrer">
+          <i class="icon book">▯</i>Lib
+        </a>
+        <a href="https://learn.tsinghua.edu.cn/" target="_blank" rel="noreferrer">
+          <i class="icon pen">✎</i>Learn
+        </a>
+        <a href="https://mails.tsinghua.edu.cn/" target="_blank" rel="noreferrer">
+          <i class="icon mail"></i>Mail
+        </a>
+      </nav>
+    </section>
+  </main>
+</body>
+</html>
